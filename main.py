@@ -1,2 +1,0 @@
-print("Welcome to hospital-homepage")
-print("This is the main program file.")
